@@ -7,7 +7,7 @@
 3. Add relay stream in Liquidsoap custom configuration (follow template in file). 
 
 **Limitations**: 
-* Some show times are not handled properly (root cause: [link to code](https://github.com/lahmacunradio/frontend/blob/116605510f1b2aa521609a7dc2082740ad3d4e8c/app/components/RadioPlayer.vue#L522))
+* Some show times are not handled properly (root cause: [link to code](https://github.com/lahmacunradio/frontend/blob/116605510f1b2aa521609a7dc2082740ad3d4e8c/app/components/RadioPlayer.vue#L522) and to [issue](https://github.com/lahmacunradio/frontend/issues/303))
    * Examples that work
       * Regular show `20h-20:59`, Relayed stream show `21-22h`
          * Note: e.g., at `21:30` the time is chopped to hour (21) and `20 <= 21 <= 21` so the relayed show will be shown (correctly)
